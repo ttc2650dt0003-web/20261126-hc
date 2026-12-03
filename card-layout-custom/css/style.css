@@ -1,0 +1,467 @@
+@charset "utf-8";
+/* ====================
+基本設定
+==================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====================
+  全体スタイル
+==================== */
+body {
+  color: #222;
+  background-color: #fff;
+}
+
+/* ====================
+  ヘッダー
+==================== */
+header {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url("../img/header.jpeg") center / cover no-repeat;
+  padding: 0 0 60px;
+  text-align: center;
+  width: 100%;
+}
+
+/* ロゴ */
+.logo {
+  background-color: #fff;
+  padding: 20px 0;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+/* コピー全体 */
+.copy {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* コピー見出し */
+.copy h1 {
+  font-size: 36px;
+  color: #000;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+/* コピー本文 */
+.copy p {
+  font-size: 16px;
+  color: #000;
+  line-height: 1.75;
+  margin-bottom: 5px;
+}
+
+
+/* ====================
+  メインセクション
+==================== */
+section {
+  max-width: 1200px;
+  margin: 150px auto;
+}
+
+/*** セクション見出し ***/
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* セクション補足ラベル */
+.section-label {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+}
+
+/*** ボタン ***/
+.btn-detail {
+  border: 2px solid #1571da;
+  background-color: #fff;
+  color: #1571da;
+  display: block;
+  width: 180px;
+  height: 50px;
+  margin: 40px auto 0;
+  padding: 0 40px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ボタンホバー時 */
+.btn-detail:hover {
+  background-color: #f0f7ff;
+}
+
+
+/* ====================
+  特徴セクション
+==================== */
+.reason-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+/*** 理由カード ***/
+.card-reason {
+  background: url("https://placehold.jp/9197ee/ffffff/400x300.png?text=bg-img") center top / cover no-repeat;
+  background-color: rgba(255, 255, 255, 0.6);
+  background-blend-mode: lighten;
+  width: 380px;
+  min-height: 280px;
+  padding: 20px 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.card-reason.reason-1 {
+  background-image: url("../img/reason-1.jpg");
+}
+.card-reason.reason-2 {
+  background-image: url("../img/reason-2.jpg");
+}
+.card-reason.reason-3 {
+  background-image: url("../img/reason-3.jpg");
+}
+
+/* 番号 */
+.card-reason-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: #666;
+}
+
+/* 説明文 */
+.card-reason-text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.5;
+}
+
+
+/* ====================
+  機能セクション
+==================== */
+.func-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px 30px;
+  margin-bottom: 40px;
+}
+
+/*** 機能カード ***/
+.card-func {
+  background: #f2f2f2;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* アイコン */
+.card-func-icon {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* テキスト領域 */
+.card-func-text {
+  flex: 1;
+}
+
+/* 機能タイトル */
+.card-func-text h3 {
+  font-size: 20px;
+  color: #1571da;
+  margin-bottom: 18px;
+}
+
+/* 機能説明 */
+.card-func-text p {
+  line-height: 1.75;
+}
+
+/* 大サイズカード */
+.card-func.large {
+  width: 565px;
+  padding: 30px 40px;
+}
+
+/* 小サイズカード */
+.card-func.small {
+  width: 366px;
+  padding: 40px;
+}
+
+/* 小サイズ用アイコン */
+.card-func.small .card-func-icon {
+  width: 100px;
+  height: 100px;
+}
+
+
+/* ====================
+  実績セクション
+==================== */
+/* 説明文 */
+.results-lead {
+  text-align: center;
+  color: #1571da;
+  font-size: 18px;
+  line-height: 1.9;
+  margin-bottom: 50px;
+}
+
+/*** ロゴ一覧 ***/
+.logo-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 30px;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+}
+
+.logo-list img {
+  display: block;
+  width: 100%;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* 注釈 */
+.results-note {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+}
+
+
+/* ====================
+  求人セクション
+==================== */
+.job-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/*** 求人カード ***/
+.card-job {
+  width: 565px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* 画像エリア */
+.card-job-visual {
+  position: relative;
+  background: #f2f2f2;
+}
+
+.card-job-visual img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* 画像左上のバッジ */
+.card-job-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #f2f2f2;
+  padding: 2px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* 本文エリア */
+.card-job-body {
+  padding: 24px;
+}
+
+/* 雇用形態と会社名 */
+.card-job-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.card-job-type {
+  background: #f2f2f2;
+  padding: 2px 12px;
+  border-radius: 4px;
+}
+
+/* タイトル */
+.card-job-title {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+/* 勤務地・給与・職種 */
+.card-job-info {
+  list-style: none;
+  font-size: 15px;
+  color: #555;
+}
+
+.card-job-info li {
+  padding-left: 32px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+  background-repeat: no-repeat;
+  background-position: 0 3px;
+  background-size: 22px;
+}
+
+.card-job-info em {
+  font-style: normal;
+  color: #e5483f;
+}
+
+/* アイコン */
+.icon-place {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Cpath d='M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z'/%3E%3Ccircle cx='12' cy='10' r='2.5'/%3E%3C/svg%3E");
+}
+
+.icon-pay {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8.5 7l3.5 5 3.5-5M12 12v6M9 13h6M9 15.5h6'/%3E%3C/svg%3E");
+}
+
+.icon-job {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Crect x='3' y='7' width='18' height='13' rx='2'/%3E%3Cpath d='M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18'/%3E%3C/svg%3E");
+}
+
+/*** もっと見る ***/
+.card-job-more {
+  margin: 8px 0 20px;
+}
+
+.card-job-more summary {
+  list-style: none;
+  cursor: pointer;
+  text-align: right;
+  font-size: 15px;
+  color: #333;
+  padding: 8px 0;
+}
+
+.card-job-more summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 矢印 */
+.card-job-more summary::after {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 4px 3px 12px;
+  border-right: 2px solid #333;
+  border-bottom: 2px solid #333;
+  transform: rotate(45deg);
+}
+
+.card-job-more[open] summary::after {
+  transform: rotate(-135deg);
+  margin-bottom: -2px;
+}
+
+/* 展開した中身 */
+.card-job-more dl {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 10px 0;
+  border-top: 1px solid #ddd;
+  padding-top: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.card-job-more dt {
+  font-weight: bold;
+}
+
+/*** 電話・応募ボタン ***/
+.card-job-action {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-tel {
+  flex: 0 0 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #1571da;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 34px;
+}
+
+.btn-apply {
+  flex: 1;
+  height: 72px;
+  border-radius: 36px;
+  background: #1571da;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-tel:hover,
+.btn-apply:hover {
+  opacity: .85;
+}
+
+
+/* ====================
+  フッター
+==================== */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+}
